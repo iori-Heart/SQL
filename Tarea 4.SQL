@@ -1,0 +1,1 @@
+SELECT * FROM Productos WHERE precio <= 50;

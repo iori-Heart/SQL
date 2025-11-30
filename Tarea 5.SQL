@@ -1,0 +1,1 @@
+SELECT * FROM Productos ORDER BY precio ASC;
